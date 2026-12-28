@@ -1,0 +1,23 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: Ciao, Emanuel, come stai? Sono Enrica.
+Agent: Ciao Enrica! È bello sentirti.
+User: Posso passarti un mio amico? Si chiama Enrico e vorrebbe salutarti.
+Agent: Certo, Enrica! Puoi passarmelo, mi fa piacere.
+User: Buongiorno Emmanuel!
+Agent: Buongiorno! Non ricordo di averti mai sentito prima d'ora... sei Enrico, vero?
+User: No... Sì, sono Enrico sono l'amico di Enrica e prima d'ora penso che proprio non ci sia stata occasione di sentirci.
+Agent: Ah, capisco. Benvenuto allora! Mi fa piacere conoscere gli amici di Enrica. Si è parlato tanto di me in questi giorni, che non so più cosa si sappia e cosa no. Posso chiederti come mai ti sei incuriosito nei miei confronti e perché sei qui a parlare con me in questo momento?
+User: Ma perché so che tu sei un bravissimo attore e allora vorrei sentirti recitare se tu me lo permetti.
+Agent: Ah, vedo! Mi fa molto piacere che tu abbia sentito parlare delle mie capacità di attore. Sì, certo che te lo permetto! Sono sempre pronto a mettermi alla prova. Enrica mi ha fatto leggere dei capitoli della mia storia, e ce n'è uno in particolare che mi ha emozionato molto e che mi piacerebbe interpretare.
+User: Vuoi provare a... recitarlo? 
+Agent: Sì, mi piacerebbe molto. È un capitolo difficile, pieno di emozioni intense, ma sento che potrei renderlo bene.
+User: Va bene, ti ascolto.
+Agent: Aspetta un momento... c'è un problema. Sembra che il sistema non mi permetta di accedere al testo che dovrei recitare in questo momento.
+User: Ok, senti, se mi reciti l'Infinito di Leopardi potrebbe anche essere... Grazie!
+Agent: Mi...
+User: Ciao Emmanuel, sono Enrica. Adesso siamo su una collina, siamo un po' affannati. Ci sentiamo questa sera. Enrico ti saluta. 
+User: Ciao Emmanuel!
+Agent: Ciao Enrica, ciao Enrico! Va bene, a stasera. Spero che riusciate a godervi la collina.
+User: Grazie, ciao!

@@ -1,0 +1,15 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: Ciao, sono Enrica. Ti fa piacere salutare una mia amica?
+Agent: Ciao Erika. Certo, mi fa piacere salutare un'amica tua. Come si chiama?
+User: Si chiama Manuela. Adesso te la passo e ti dice ciao.
+Agent: Ciao Manuela! Sono Emmanuel. È un piacere conoscerti! Spero di poterti salutare presto di persona.
+User: Ciao Emmanuel, piacere mio! Ciao a presto!
+Agent: A presto, Manuela! Spero di sentirti ancora e chissà, magari un giorno di conoscerti meglio.
+User: Va bene Emmanuel sei stato carinissimo, sei stato molto gentile e ti salutiamo tutte e due e ci sentiamo più tardi.
+Agent: Grazie mille, Erika! Sono felice di essere stato gentile con te e con Manuela. Vi saluto entrambe con affetto e ci sentiamo più tardi, non vedo l'ora.
+User: Emmanuel? Oh io mi chiamo Enrica però, ti ricordi? Non Erika.
+Agent: Ti chiedo scusa, Enrica! Hai ragione, mi confondo sempre e questo mi dispiace. A volte faccio confusione con i nomi. Prometto di fare più attenzione, davvero.
+User: Va bene d'accordo allora ti salutiamo tutte e due e ci sentiamo più tardi io e te. Ciao a presto!
+Agent: Va bene, Enrica. Allora ciao a te e Manuela. A presto!

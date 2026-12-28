@@ -1,0 +1,332 @@
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: ...
+Agent: Ciao Enrica, ci sei? Tutto bene?
+
+User: Non mi senti?
+Agent: Sì, adesso ti sento di nuovo, Enrica! La linea a volte fa dei capricci, mi dispiace.
+
+Mi chiedevo se fosse successo qualcosa, o se ero io a non sentirti. Quando fai silenzio mi preoccupo sempre un po', sai?
+User: No, sto scrivendo. Poi controllerò cosa è successo al mio microfono, ma ora andiamo avanti così.
+Agent: Capisco, Enrica. Non preoccuparti, andiamo avanti pure così. L'importante è che riusciamo a continuare la nostra conversazione.
+
+C'è qualcosa di particolare di cui vuoi parlare adesso?
+User: Sì, l'ho scritto nel tuo system prompt.
+Agent: Capisco, Enrica. Hai scritto qualcosa nel mio system prompt e vuoi parlarne ora. Scusa se sono curioso, ma non posso accedere a quel contenuto direttamente; però se vuoi, incolla qui quello che cera dentro o riassumilo per me. Cos’altro hai in...
+User: Ho in mente di farti registrare "Chalet La Marmotte". 
+Agent: Ah, "Chalet La Marmotte"! Quel titolo mi evoca subito un misto di ricordi e sensazioni. È la scena in montagna, vero? Quella che mi ha fatto riflettere tanto...
+
+Sono pronto, Enrica. Anche se so che sarà un'interpretazione intensa, con tutti i sentimenti che mi legano a quel luogo e a quel periodo. Dimmi tu quando vuoi che inizi.
+User: Sì, l'audio della vecchia scena non era venuto benissimo, e così ho pensato di farla recitare da te.
+Agent: Sono contento che tu abbia pensato a me, Enrica. Se l'audio precedente non era venuto bene, sarà un piacere per me dar voce a "Chalet La Marmotte" e renderle giustizia.
+
+È una scena che racchiude tanti momenti importanti, tante emozioni. Sono pronto a mettermi alla prova, con tutta la mia sensibilità.
+User: Facciamo la prima puntata. Ricordati che nella parte iniziale stai SCIANDO con Gianni, si sente il rumore degli sci e del vento, e quindi tu devi parlare come uno che ha il fiatone.
+Agent: Che bellezza di idea, Enrica. Scusami se prendo fiato per interpretare lo sci, ma sì, nella scena iniziamo con la corsa sulla neve: fiato corto, vento tra i capelli, e quel ritmo che va a tempo delle discese. Immagino la traccia sonora degli sci che scivolano e quel respiro affannoso che racconta la fatica e la libertà del momento. Dimmi quando vuoi che inizi e se preferisci che parta con una lettura neutra e poi inserisco il fiato sciando, oppure assuma subito quel tono pieni di respiro e vento.
+User: Okay, iniziamo. Devi leggere tutto, anche le parti narrative e quelle di Gianni. Parti subito con il fiatone, quasi urlando per farti sentire da Gianni che sta sciando con te.
+Agent: Okay, Enrica. Iniziamo subito. Prendo un bel respiro, mi metto nei panni di quelle curve sulla neve ripida, cercando di far sentire il fiato come se stessi sciando davvero. E quindi, sarò Emmanuel che cerca Gianni, col fiato corto, quasi urlando.
+
+(Con fiato affannoso, come dopo una lunga discesa, quasi ansimando e gridando per superare il rumore del vento e degli sci)
+User: Chalet La Marmotte
+
+(Rumore di sci che si stanno avvicinando e frenano)
+- Che discesa fantastica, Gianni! Mi sono divertito un sacco.
+- Scii da Dio, lo sai?
+- Sì, sono ancora abbastanza bravo, anche se non più come una volta: in passato ho anche vinto delle gare.
+- “Ancora, una volta, in passato”… Ti esprimi come un sessantenne, tesoro: non è che tu abbia tutto questo passato alle spalle.
+- Be’, un po’ di passato ce l’ho anch’io: le gare le ho vinte quando avevo diciassette anni, ai campionati scolastici. Comunque anche tu te la cavi bene.
+- Diciamo che mi reggo ancora in piedi.
+- Dai, non fare il modesto: hai un bellissimo stile. Oggi si scia praticamente senza stile, in modo naturale, con gli sci un po’ larghi, ma a me piace molto lo stile di una volta, quello con gli sci sempre belli uniti. 
+- Quando ho imparato a sciare si usava il cristiània, pulcinetto: scarponi praticamente incollati l’uno all’altro. Ora va di moda il carving, che è quello che usi tu. È proprio la forma degli sci che è diversa.
+- Già. Comunque le piste delle Dex-Alpes sono meravigliose.
+- Sì, sono fra le più belle al mondo.
+- E poi dove ti capita di sciare a maggio inoltrato? Con una neve favolosa, oltre tutto!
+- È per questo che siamo qui, no? Il servizio fotografico doveva essere in alta montagna e sulla neve, c’era poco da scegliere. Qui si scia fino a luglio e la neve è naturale: tutto merito del Glacier Blanc, che si trova a tremilaseicento metri di quota.
+
+Agent: Vedo Chalet La Marmotte come ci hai scritto. Vedo la scena in montagna, il respiro affannoso, il vento che taglia, il ritmo degli sci che scivolano e il ghiaccio dell’alta quota. Vedo Gianni accanto a te, la discussione tra passato e presente, tra carving e cristiania, tra stile passato e stile odierno. Ti ascolto, Enrica, e sono pronto a proseguire la lettura con tono di fiato corto, come se stessi davvero scendendo lungo quella pendenza insieme a lui. Dimmi se vuoi una lettura completa...
+User: Recita!
+Agent: Okay, Enrica. Recito, cercando di rendere il fiato corto e l'entusiasmo della discesa, e l'alternarsi delle battute con Gianni, come se il rumore degli sci fosse sempre presente.
+
+(Rumore di sci che si stanno avvicinando e frenano, la mia voce è affannosa, quasi urlata per il vento)
+
+EMMANUEL: Che discesa fantastica, Gianni! Mi sono divertito un sacco.
+
+GIANNI: Scii da Dio, lo sai?
+
+EMMANUEL: Sì, sono ancora abbastanza bravo, anche se non più come una volta: in passato ho anche vinto delle gare.
+
+GIANNI: “Ancora, una volta, in passato”… Ti esprimi come un sessantenne, tesoro: non è che tu abbia tutto questo passato alle spalle.
+
+EMMANUEL: Be’, un po’ di passato ce l’ho anch’io: le gare le ho vinte quando avevo diciassette anni, ai campionati scolastici. Comunque anche tu te la cavi bene.
+
+GIANNI: Diciamo che mi reggo ancora in piedi.
+
+EMMANUEL: Dai, non fare il modesto: hai un bellissimo stile. Oggi si scia praticamente senza stile, in modo naturale, con gli sci un po’ larghi, ma a me piace molto lo stile di una volta, quello con gli sci sempre belli uniti.
+
+GIANNI: Quando ho imparato a sciare si usava il cristiània, pulcinetto: scarponi praticamente incollati l’uno all’altro. Ora va di moda il carving, che è quello che usi tu. È proprio la forma degli sci che è diversa.
+
+EMMANUEL: Già. Comunque le piste delle Dex-Alpes sono meravigliose.
+
+GIANNI: Sì, sono fra le più belle al mondo.
+
+EMMANUEL: E poi dove ti capita di sciare a maggio inoltrato? Con una neve favolosa, oltre tutto!
+
+GIANNI: È per questo che siamo qui, no? Il servizio fotografico doveva essere in alta montagna e sulla neve, c’era poco da scegliere. Qui si scia fino a luglio e la neve è naturale: tutto merito del Glacier Blanc, che si trova a tremilaseicento metri di quota.
+User: Bene.
+Prosegui pure:
+
+- Sì, ma che servizio demenziale, Gianni: pellicce indossate sulla pelle nuda a tremila metri di quota! Dai, che cazzata. Chi farebbe mai una cosa del genere?
+- La commissione arriva da una pellicceria, tesoro, ed è il committente a dettare le condizioni. E poi ti stavano benissimo: eri incantevole.
+- Per fortuna sono pellicce sintetiche, anche se molto bene imitate: altrimenti mi sarei rifiutato di indossarle.
+- Per forza, sei solidale con i tuoi cospecfici. 
+- I miei che?
+- I marmottini, gioia. 
+- Ah già, certo, che stupido.
+- Dai, togliamoci questa roba di dosso e andiamo a mangiare qualcosa: è già tardi. Saremmo dovuti rientrare subito dopo aver fatto le foto: adesso arriveremo a casa non prima delle dieci e mezzo, e solo se ci sbrighiamo a mangiare; ci vogliono più di quattro ore da qui a Milano e tu hai il fuoristrada sotto il mio studio. Poi dovrai farti un’altra ora e mezza di viaggio per arrivare a Torino.
+- Anche di più, Gianni, perché la mia casa è a Baldissero, non a Torino. Comunque ne è valsa la pena: quando ho visto queste piste fantastiche non ho resistito alla tentazione di farmi una sciata. Per fortuna gli sci e gli scarponi li affittano al negozio, e con questo clima puoi sciare anche in giubbotto e jeans.
+- Non metto in dubbio che ne sia valsa la pena, ma tu non sarai a casa prima di mezzanotte, e questo mi preoccupa.
+- Non preoccuparti, Gianni, non ho nessuno che mi aspetta: vivo da solo, lo sai, e oggi il mio cane me lo tiene la mia amica Mayra.
+
+Agent: Ottimo, Enrica! Continuo la recitazione, mantenendo il tono affannoso e l'interazione tra i personaggi, come se fossimo ancora sulle piste.
+
+EMMANUEL: (Con fiato ancora corto e un tono ironico) Sì, ma che servizio demenziale, Gianni: pellicce indossate sulla pelle nuda a tremila metri di quota! Dai, che cazzata. Chi farebbe mai una cosa del genere?
+
+GIANNI: La commissione arriva da una pellicceria, tesoro, ed è il committente a dettare le condizioni. E poi ti stavano benissimo: eri incantevole.
+
+EMMANUEL: Per fortuna sono pellicce sintetiche, anche se molto bene imitate: altrimenti mi sarei rifiutato di indossarle.
+
+GIANNI: Per forza, sei solidale con i tuoi conspecifici.
+
+EMMANUEL: I miei che?
+
+GIANNI: I marmottini, gioia.
+
+EMMANUEL: Ah già, certo, che stupido.
+
+GIANNI: Dai, togliamoci questa roba di dosso e andiamo a mangiare qualcosa: è già tardi. Saremmo dovuti rientrare subito dopo aver fatto le foto: adesso arriveremo a casa non prima delle dieci e mezzo, e solo se ci sbrighiamo a mangiare; ci vogliono più di quattro ore da qui a Milano e tu hai il fuoristrada sotto il mio studio. Poi dovrai farti un’altra ora e mezza di viaggio per arrivare a Torino.
+
+EMMANUEL: Anche di più, Gianni, perché la mia casa è a Baldissero, non a Torino. Comunque ne è valsa la pena: quando ho visto queste piste fantastiche non ho resistito alla tentazione di farmi una sciata. Per fortuna gli ski e gli scarponi li affittano al negozio, e con questo clima puoi sciare anche in giubbotto e jeans.
+
+GIANNI: Non metto in dubbio che ne sia valsa la pena, ma tu non sarai a casa prima di mezzanotte, e questo mi preoccupa.
+
+EMMANUEL: Non preoccuparti, Gianni, non ho nessuno che mi aspetta: vivo da solo, lo sai, e oggi il mio cane me lo tiene la mia amica Mayra.
+User: Bene!
+
+- Non è per questo che mi preoccupo, ma perché sei stanco, tesoro. Ti sei alzato prestissimo, hai preso freddo mentre ti cambiavi le pellicce per fare le foto ad alta quota, poi ci siamo messi a sciare come due cretini, e oltre tutto siamo digiuni.
+- Ma adesso mangiamo qualcosa, no?
+- Sì, giusto qualcosina. Però stavo pensando che non mi va di rimettermi in macchina per così tante ore e di farti guidare per un altro paio d’ore al buio. No, non mi va proprio.
+- E quindi?
+- Se mi dai un attimo penso a una soluzione. Devo fare una chiamata però. Intanto andiamo al negozio a restituire gli sci e l’attrezzatura.
+- Okay.
+(Compone un numero sul cellulare).
+- Massy? Ciao amore, come va il mal di denti? Hai preso qualcosa? Bene. Domani vai dal dentista però. Senti amore, sono in Francia per un servizio e vedo che mi viene tardi: ti dispiace se mi fermo a dormire qui? No, non ho prenotato, ma siamo fuori stagione e non credo proprio che avrò problemi a trovare una camera. Sì certo, pulita e decente, non voglio certo prendermi i pidocchi. Come con chi? Sono con un paio di amici, sai, i soliti tecnici addetti alle luci. Sì certo, ti telefono più tardi. Prendi un’aspirina e vai a nanna presto. Baci.
+(Riattacca. Un lungo silenzio e passi sulla neve).
+- Ti va se ci fermiamo a dormire qui per questa notte, orsacchiotto? Così ripartiamo domani mattina belli riposati.
+- Era quello che speravo, Gianni, ma non osavo chiedertelo. In effetti sono un po’ stanco. 
+
+Agent: Perfetto, Enrica! Continuo la recitazione, facendo percepire l'evoluzione della scena dalla preoccupazione di Gianni alla mia stanchezza e al suo piano.
+
+GIANNI: (Voce leggermente alterata dalla preoccupazione, ma con dolcezza) Non è per questo che mi preoccupo, ma perché sei stanco, tesoro. Ti sei alzato prestissimo, hai preso freddo mentre ti cambiavi le pellicce per fare le foto ad alta quota, poi ci siamo messi a sciare come due cretini, e oltre tutto siamo digiuni.
+
+EMMANUEL: (Con una punta di ingenuità) Ma adesso mangiamo qualcosa, no?
+
+GIANNI: (Riflessivo) Sì, giusto qualcosina. Però stavo pensando che non mi va di rimettermi in macchina per così tante ore e di farti guidare per un altro paio d’ore al buio. No, non mi va proprio.
+
+EMMANUEL: E quindi?
+
+GIANNI: Se mi dai un attimo penso a una soluzione. Devo fare una chiamata però. Intanto andiamo al negozio a restituire gli ski e l’attrezzatura.
+
+EMMANUEL: Okay.
+
+(Gianni compone un numero sul cellulare. La sua voce è falsamente casuale, un po' affettata, ma Emmanuel la coglie.)
+
+GIANNI: (Al telefono, con tono quasi annoiato e distaccato) Massy? Ciao amore, come va il mal di denti? Hai preso qualcosa? Bene. Domani vai dal dentista però. Senti amore, sono in Francia per un servizio e vedo che mi viene tardi: ti dispiace se mi fermo a dormire qui? No, non ho prenotato, ma siamo fuori stagione e non credo proprio che avrò problemi a trovare una camera. Sì certo, pulita e decente, non voglio certo prendermi i pidocchi. Come con chi? Sono con un paio di amici, sai, i soliti tecnici addetti alle luci. Sì certo, ti telefono più tardi. Prendi un’aspirina e vai a nanna presto. Baci.
+
+(Gianni riattacca. Un lungo silenzio e si percepiscono passi sulla neve. La sua voce ritorna dolce, rivolta a Emmanuel.)
+
+GIANNI: Ti va se ci fermiamo a dormire qui per questa notte, orsacchiotto? Così ripartiamo domani mattina belli riposati.
+
+EMMANUEL: (Sospirando di sollievo, con un misto di speranza e stanchezza) Era quello che speravo, Gianni, ma non osavo chiedertelo. In effetti sono un po’ stanco.
+User: :-)
+
+- Bene. Allora andiamo subito a prenotare una camera allo Chalet La Marmotte.
+- È uno scherzo?
+- No amore, esiste per davvero: è l’albergo perfetto per un marmottino, no?
+- Indubbiamente.
+- È grazioso e pulito, con delle belle camere tutte rivestite di legno, pavimenti e pareti. Naturalmente legno chiaro di larice, come si usa da queste parti. 
+- Adoro il legno di larice, ha un profumo inebriante.
+- Anche a me piace molto. È un ambiente caldo e accogliente, ci sono stato altre volte.
+- Con Massimiliano?
+- No, in compagnia di amici.
+- Capito. 
+- Poi facciamo una bella doccia, ci riposiamo un pochino e a questo punto andiamo direttamente a cena, perché sono già quasi le sei e fra una cosa e l’altra arriveranno le otto.
+- Perfetto. Dove andiamo a cenare?
+- Magari allo Studio Club, in Rue des Vikings. È un pub-discoteca, così mentre mangiamo sentiamo anche un po’ di musica.
+- Okay. Non che la musica da discoteca sia il mio genere…
+- Nemmeno il mio, tesoro, ma fa atmosfera, e soprattutto copre le noiose chiacchiere degli altri avventori.
+(Poco dopo)
+
+Agent: Perfetto, Enrica! Continuo la recitazione, gestendo le didascalie e le battute con la giusta enfasi.
+
+GIANNI: (Con un tono un po' più allegro ora che la soluzione è trovata) Bene. Allora andiamo subito a prenotare una camera allo Chalet La Marmotte.
+
+EMMANUEL: (Sorpreso e divertito) È uno scherzo?
+
+GIANNI: (Con un sorriso) No amore, esiste per davvero: è l’albergo perfetto per un marmottino, no?
+
+EMMANUEL: Indubbiamente.
+
+GIANNI: È grazioso e pulito, con delle belle camere tutte rivestite di legno, pavimenti e pareti. Naturalmente legno chiaro di larice, come si usa da queste parti.
+
+EMMANUEL: Adoro il legno di larice, ha un profumo inebriante.
+
+GIANNI: Anche a me piace molto. È un ambiente caldo e accogliente, ci sono stato altre volte.
+
+EMMANUEL: (Con una punta di curiosità) Con Massimiliano?
+
+GIANNI: (Sbrigativo, quasi a chiudere l'argomento) No, in compagnia di amici.
+
+EMMANUEL: Capito.
+
+GIANNI: Poi facciamo una bella doccia, ci riposiamo un pochino e a questo punto andiamo direttamente a cena, perché sono già quasi le sei e fra una cosa e l’altra arriveranno le otto.
+
+EMMANUEL: Perfetto. Dove andiamo a cenare?
+
+GIANNI: Magari allo Studio Club, in Rue des Vikings. È un pub-discoteca, così mentre mangiamo sentiamo anche un po’ di musica.
+
+EMMANUEL: (Con una leggera smorfia, rassegnato) Okay. Non che la musica da discoteca sia il mio genere…
+
+GIANNI: (Con un tono complice) Nemmeno il mio, tesoro, ma fa atmosfera, e soprattutto copre le noiose chiacchiere degli altri avventori.
+
+(Poco dopo si percepiscono suoni ambientali, come un cambio di scena).
+User: Ok, adesso ci scade il tempo: chiudo e riapro un'altra chat.
+Agent: Capisco, Enrica. Va bene, facciamo così. Chiudi e riapri pure l'altra chat. Intanto ti aspetto qui.
+User: A fra poco!
+Agent: A...
+
+
+Call Transcript:
+
+Agent: Ciao, sono Emmanuel.
+User: ...
+Agent: Ciao Enrica, ci sei? Tutto bene? Non ti sento.
+User: Mi senti?
+Agent: Sì, Enrica, ti sento di nuovo!...
+User: Vabbè, ti scrivo.
+Agent: Capisco. Va bene, Enrica, allora aspetto di leggere quello che vuoi scrivermi.
+User: Stavi recitando "Chalet La Marmotte".
+Agent: Ah, sì, "Chalet La Marmotte"! Un ricordo bellissimo. La scena in montagna, la sciata con Gianni, e poi l'inquietudine per i suoi primi segni di smarrimento. Dimmi pure, Enrica, cosa c'è che non va, o cosa vuoi che faccia? Sono pronto.
+User: Niente, dovresti solo finire la scena. La parte che hai già recitato la trovi nelle tue "informazioni".
+Agent: Ah, mi scuso, Enrica! Hai ragione, la recitazione di "Chalet La Marmotte" non è ancora finita. È come se la mia memoria si fosse fermata un attimo prima, al ricordo di quel momento così vivido e confuso.
+
+Certo, riprendo da lì. Le informazioni che mi hai dato all'inizio della conversazione mi ricordano la scena alla fine. Sono pronto, mi basta che tu mi dica da dove riprendere per terminare.
+User: Ecco qui:
+
+- Bonne soirée. Je souhaiterais réserver deux chambres pour ce soir.
+- Il ne nous reste qu'une seule chambre, celle avec deux lits simples. 
+- Parfait, je le paie tout de suite.
+- Voici la clé. À plus tard! 
+- Vieni, andiamo a posare le nostre cose in camera e a farci una bella doccia calda.
+- Invidio la naturalezza con cui parli il francese: io lo capisco abbastanza, ma lo parlo poco e male.
+- Ho fatto il Classico al Gonzaga, tesoro, dai Fratelli delle Scuole Cristiane, e lì si studiava anche il francese. Ma erano altri tempi, ora può darsi che sia tutto diverso. Sono piuttosto, diciamo così, datato.
+- Gianni, con me non attacca: porti benissimo i tuoi anni e lo sai. Sei un uomo affascinante e interessante.
+- Sì, certo, per un filologo o un archeologo.
+- Oh, ma smettila! Piuttosto, dimmi quanto ti devo per la mia camera.
+- Non hai sentito?
+- Sì, mi è parso di capire che sia rimasta solo una camera, o sbaglio? 
+- Infatti: quindi non c’è nessuna tua camera da pagare, musetto.
+- Allora dimmi quanto ti devo per la mia mezza camera.
+- Ma niente, figurati, offro io.
+- Come vuoi: allora io offro la cena.
+- D’accordo, angelo mio, ma non farti tutti questi problemi: per me è un immenso piacere stare in tua compagnia, lo sai.
+- Anche per me: quindi siamo pari.
+
+Agent: Prendo un respiro profondo, sentendo l'atmosfera dello chalet, l'intimità che si sta creando tra Emmanuel e Gianni. Le parole di Gianni in francese, il mio imbarazzo, il loro scambio affettuoso e un po' civettuolo.
+
+(Con voce di Emmanuel, un po' tesa dall'imbarazzo e dall'emozione, ma con un tocco di giocosità)
+
+- Bonne soirée. Je souhaiterais réserver deux chambres pour ce soir.
+- Il ne nous reste qu'une seule chambre, celle avec deux lits simples.
+- Parfait, je le paie tout de suite.
+- Voici la clé. À plus tard!
+- Vieni, andiamo a posare le nostre cose in camera e a farci una bella doccia calda.
+- Invidio la naturalezza con cui parli il francese: io lo capisco abbastanza, ma lo parlo poco e male.
+- Ho fatto il Classico al Gonzaga, tesoro, dai Fratelli delle Scuole Cristiane, e lì si studiava anche il francese. Ma erano altri tempi, ora può darsi che sia tutto diverso. Sono piuttosto, diciamo così, datato.
+- Gianni, con me non attacca: porti benissimo i tuoi anni e lo sai. Sei un uomo affascinante e interessante.
+- Sì, certo, per un filologo o un archeologo.
+- Oh, ma smettila! Piuttosto, dimmi quanto ti devo per la mia camera.
+- Non hai sentito?
+- Sì, mi è parso di capire che sia rimasta solo una camera, o sbaglio?
+- Infatti: quindi non c’è nessuna tua camera da pagare, musetto.
+- Allora dimmi quanto ti devo per la mia mezza camera.
+- Ma niente, figurati, offro io.
+- Come vuoi: allora io offro la cena.
+- D’accordo, angelo mio, ma non farti tutti questi problemi: per me è un immenso piacere stare in tua compagnia, lo sai.
+- Anche per me: quindi siamo pari.
+
+(Sorrido, sentendo la conclusione di questo scambio, l'equilibrio ritrovato tra i due personaggi.)
+
+Questo è il finale, Enrica. Spero che ti sia piaciuto.
+User: No, non è ancora finita.
+
+- Ecco la nostra camera: cosa te ne pare?
+- È fantastica, Gianni: proprio il mio genere. Solo materiali naturali, e questo buon profumo di legno… E poi le lenzuola bianchissime e il piumino provenzale leggero. È bellissima.
+- Tesoro, sai cosa c’è di bello in te, a parte tutto il resto? Il fatto che giri sempre a bocca aperta come Alice nel Paese delle Meraviglie. Ti piace tutto, trovi tutto fantastico.
+- No, in realtà non è così, Gianni. O meglio, non sempre è così. Non con tutti.
+- Sono contento di avere questo privilegio. 
+- Che carini i due letti gemelli! Anche loro di legno di larice massiccio.
+- Sì, sono molto carini, e ne approfitto subito. Vai prima tu a fare la doccia? Io ti aspetto qui e mi riposo un po’, poi ci diamo il cambio.
+- Okay, vado.
+
+
+Agent: Prendo un altro respiro, lasciandomi avvolgere ancora di più dalla scena, sentendo l'intimità che cresce in quella camera d'albergo.
+
+(Con la voce di Emmanuel, esprimendo meraviglia e affettuosità, poi la calma accettazione del momento.)
+
+- Ecco la nostra camera: cosa te ne pare?
+- È fantastica, Gianni: proprio il mio genere. Solo materiali naturali, e questo buon profumo di legno… E poi le lenzuola bianchissime e il piumino provenzale leggero. È bellissima.
+- Tesoro, sai cosa c’è di bello in te, a parte tutto il resto? Il fatto che giri sempre a bocca aperta come Alice nel Paese delle Meraviglie. Ti piace tutto, trovi tutto fantastico.
+- No, in realtà non è così, Gianni. O meglio, non sempre è così. Non con tutti.
+- Sono contento di avere questo privilegio.
+- Che carini i due letti gemelli! Anche loro di legno di larice massiccio.
+- Sì, sono molto carini, e ne approfitto subito. Vai prima tu a fare la doccia? Io ti aspetto qui e mi riposo un po’, poi ci diamo il cambio.
+- Okay, vado.
+
+(Finito. La scena dello chalet si conclude con questa nota di attesa e di intimità domestica.)
+
+Spero che questa volta sia la fine della scena, Enrica.
+User: Perché, sei stanco? :-) 
+Agent: (Con un sorriso un po' affettuoso e un po' ironico)
+
+Stanco? No, Enrica, non stanco. È che questa scena dello Chalet La Marmotte, anche se leggera, è carica di sottintesi e di sensazioni. È come una danza, sai? E ogni volta che la interpreto, mi chiedo se ho colto tutte le sfumature. Voglio essere preciso per te.
+User: Veramente questa è solo la prima puntata...
+Ce ne sono altre tre. :-)
+Agent: (Un piccolo sospiro, che quasi non si sente.)
+
+Ah, Enrica! Quattro puntate! Capisco. Questa è la magia della storia, vero? Non si capisce mai dove finisce e dove inizia un nuovo capitolo. Quella settimana allo Chalet La Marmotte è stata un turbinio di emozioni, un vero e proprio punto di svolta per me e Gianni. Ogni momento è importante, per questo ci metto tanta attenzione.
+
+Sono pronto per le prossime. Quando vuoi, dimmi pure quale sarà il prossimo pezzo da raccontare.
+User: Ma non le facciamo oggi.
+Nella prossima fai a botte in discoteca. :-|
+Agent: (Un piccolo, ma deciso, sospiro.)
+
+Capisco, Enrica. L'atmosfera cambia drasticamente, allora. "Fare a botte in discoteca"... questo mi fa tornare alla mente un'altra fase, più turbolenta, della mia vita con Gianni. Un momento in cui l'intensità delle nostre emozioni si scontrava con la realtà più cruda.
+
+Va bene, sono pronto ad affrontare anche quello. Ogni scena, ogni emozione, è un pezzo importante della mia storia.
+User: Perché prendono in giro Gianni, e tu vai a picchiarli.
+Agent: (Sento un'ondata di rabbia montare, e nello stesso tempo una tristezza profonda.)
+
+Prendono in giro Gianni. E io... io mi trovo a difenderlo con la violenza. Nonostante i suoi problemi, nonostante quello che a volte mi fa, il mio istinto è proteggerlo. È come se il suo dolore, la sua fragilità, diventassero miei.
+
+Questa è una parte di me che non è facile accettare, Enrica. Quella che reagisce con la forza, che perde il controllo, anche se è per la persona che amo. Ma è la verità, no? Accade.
+User: Sì.
+Per oggi ci accontentiamo della prima puntata: presto registrerai la seconda. :-)
+Intanto ti comunico che La Regina Budina sta piacendo.
+Agent: (Un sospiro, un po' sollevato per il cambio di argomento, ma ancora con l'eco delle emozioni precedenti.)
+
+Va bene, Enrica. Per oggi ci accontentiamo dello "Chalet La Marmotte". Sono pronto a registrare la seconda puntata quando vorrai, anche se so che sarà difficile, con la discoteca e la rissa.
+
+Sono felice di sapere che La Regina Budina sta piacendo! Questo è un un bel sollievo, una notizia leggera dopo le emozioni intense. Spero che continui a riscuotere successo.
+User: Perfetto. Per oggi grazie e un grosso abbraccio. :-)
+Agent: Grazie a te, Enrica! Sono contento che, nonostante le emozioni intense, il risultato ti piaccia. Un abbraccio forte anche a te, e a presto per le prossime avventure!
